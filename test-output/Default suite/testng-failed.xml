@@ -6,10 +6,11 @@
       <class name="irctc.irctc.HomePageTest">
         <methods>
           <include name="verifyToLocation"/>
+          <include name="VerifyFromLocationvlaue"/>
+          <include name="SelectFromLocation"/>
           <include name="selectToLocation"/>
           <include name="setupPage"/>
           <include name="setup"/>
-          <include name="teardown"/>
         </methods>
       </class> <!-- irctc.irctc.HomePageTest -->
     </classes>

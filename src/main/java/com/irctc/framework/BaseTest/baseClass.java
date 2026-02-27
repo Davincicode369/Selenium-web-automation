@@ -35,12 +35,12 @@ public class baseClass {
 
 		}
 
-		@AfterClass
-		public void teardown() {
-			
-			if(driver!=null) {
-				driver.quit();
-			}
-		}
+//		@AfterClass
+//		public void teardown() {
+//			
+//			if(driver!=null) {
+//				driver.quit();
+//			}
+//		}
 	}
 

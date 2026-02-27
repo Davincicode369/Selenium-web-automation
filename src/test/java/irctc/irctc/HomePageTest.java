@@ -18,13 +18,18 @@ public class HomePageTest extends baseClass{
 		  homePage = new HomePage(driver);
 	  }
 	  
+	  
 
 		
 	@Test
 	public void SelectFromLocation() {
-	    homePage.selectFromLocation("Kochi");
-	  
+	    homePage.selectFromLocation("Kochi");  
 	}
+	
+//	@Test
+//	public void verifySearchTrainBtn() {
+//		homePage.verifySearchTrainBtn();
+//	}
 	
 	@Test
 	public void VerifyFromLocationvlaue() {
@@ -44,6 +49,8 @@ public class HomePageTest extends baseClass{
 		String ExpectedLocation ="TRIVANDRUM CNTL - TVC (THIRUVANANTHAPURAM)";
 		Assert.assertEquals(ACToLocation, ExpectedLocation, "Actual and Expected Destinaiton location not same");
 	}
+	
+
 	
 
 
